@@ -1,0 +1,70 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "columns": [
+    {
+      "name": "chemicalname",
+      "dataType": "string",
+      "description": "Name of the chemical"
+    },
+    {
+      "name": "chemicalid",
+      "dataType": "string",
+      "description": "MeSH identifier for the chemical",
+      "@type": "cheminf:CHEMINF_000407"
+    },
+    {
+      "name": "casrn",
+      "dataType": "string",
+      "description": "CAS Registry Number",
+      "@type": "cheminf:CHEMINF_000446"
+    },
+    {
+      "name": "genesymbol",
+      "dataType": "string",
+      "description": "Gene symbol"
+    },
+    {
+      "name": "geneid",
+      "dataType": "integer",
+      "description": "NCBI Gene ID",
+      "@type": "obo:NCBIGene"
+    },
+    {
+      "name": "geneforms",
+      "dataType": "string",
+      "description": "Form of the gene (e.g., protein, mRNA)"
+    },
+    {
+      "name": "organism",
+      "dataType": "string",
+      "description": "Organism name"
+    },
+    {
+      "name": "organismid",
+      "dataType": "integer",
+      "description": "NCBI Taxonomy ID",
+      "@type": "obo:NCBITaxon"
+    },
+    {
+      "name": "interaction",
+      "dataType": "string",
+      "description": "Description of the interaction"
+    },
+    {
+      "name": "interactionactions",
+      "dataType": "string",
+      "description": "Specific actions involved in the interaction"
+    },
+    {
+      "name": "pubmedids",
+      "dataType": "string",
+      "description": "PubMed IDs referencing the interaction",
+      "@type": "dcterms:references"
+    }
+  ]
+}

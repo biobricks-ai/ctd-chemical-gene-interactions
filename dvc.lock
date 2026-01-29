@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: 73635b951343a5af8436ee27934106f2
+      size: 443
+    outs:
+    - path: download/CTD_chem_gene_ixns.csv.gz
+      hash: md5
+      md5: ab55f6d9e4622c6e1106eb4210acdaf2
+      size: 41535755
+  build:
+    cmd: python stages/02_build.py
+    deps:
+    - path: download/CTD_chem_gene_ixns.csv.gz
+      hash: md5
+      md5: ab55f6d9e4622c6e1106eb4210acdaf2
+      size: 41535755
+    - path: stages/02_build.py
+      hash: md5
+      md5: c531a59b61656af5efed50e478d266ec
+      size: 1971
+    outs:
+    - path: brick/ctd_chemical_gene_interactions.parquet
+      hash: md5
+      md5: 18ed5f3bbf6e251ae8aa325574d359ff
+      size: 60634520

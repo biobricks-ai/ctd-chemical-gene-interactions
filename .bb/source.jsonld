@@ -1,0 +1,13 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "dcterms": "http://purl.org/dc/terms/"
+  },
+  "@type": "DataDownload",
+  "name": "CTD_chem_gene_ixns.csv.gz",
+  "url": "http://ctdbase.org/reports/CTD_chem_gene_ixns.csv.gz",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "http://ctdbase.org/",
+  "license": "http://ctdbase.org/about/legal.jsp",
+  "citation": "Davis AP, et al. The Comparative Toxicogenomics Database: update 2023. Nucleic Acids Res. 2023 Jan 6;51(D1):D1257-D1262."
+}

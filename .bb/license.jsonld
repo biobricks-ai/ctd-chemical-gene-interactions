@@ -1,0 +1,8 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/"
+  },
+  "@type": "CreativeWork",
+  "license": "http://ctdbase.org/about/legal.jsp",
+  "usageInfo": "CTD data is available for public use. Please cite CTD."
+}

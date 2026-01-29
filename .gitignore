@@ -1,0 +1,6 @@
+.venv
+__pycache__
+download/
+brick/
+.dvc/config.local
+.DS_Store
