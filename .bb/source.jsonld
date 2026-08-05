@@ -1,13 +1,50 @@
 {
-  "@context": {
-    "@vocab": "https://schema.org/",
-    "dcterms": "http://purl.org/dc/terms/"
-  },
-  "@type": "DataDownload",
-  "name": "CTD_chem_gene_ixns.csv.gz",
-  "url": "http://ctdbase.org/reports/CTD_chem_gene_ixns.csv.gz",
-  "dateAccessed": "2026-01-29",
-  "dcterms:source": "http://ctdbase.org/",
-  "license": "http://ctdbase.org/about/legal.jsp",
-  "citation": "Davis AP, et al. The Comparative Toxicogenomics Database: update 2023. Nucleic Acids Res. 2023 Jan 6;51(D1):D1257-D1262."
+  "@context": "../../context/source.context.jsonld",
+  "@type": "dcat:Dataset",
+  "@id": "https://biobricks.ai/bricks/ctd-chemical-gene-interactions",
+  "dcterms:title": "CTD Chemical\u2013Gene Interactions",
+  "dcterms:description": "Curated chemical\u2013gene/protein interactions from the Comparative Toxicogenomics Database (CTD), built from CTD_chem_gene_ixns.csv.gz. Records describe how chemicals affect gene products (expression, activity, etc.) with organism, interaction actions, and PubMed references.",
+  "dcterms:license": [
+    {
+      "@id": "https://ctdbase.org/about/legal.jsp",
+      "dcterms:title": "CTD Data Usage / Legal Notice"
+    },
+    "proprietary: CTD data reproduction or use for commercial purpose is prohibited without prior express written permission; commercial license required"
+  ],
+  "biobricks:licenseName": "CTD Data Usage / Legal Notice (custom terms \u2014 non-commercial without permission)",
+  "biobricks:licenseClass": "restricted",
+  "biobricks:merckCommercialUse": "prohibited",
+  "dcterms:publisher": "MDI Biological Laboratory and NC State University",
+  "dcterms:creator": "Comparative Toxicogenomics Database (CTD)",
+  "biobricks:licenseEvidence": [
+    {
+      "source": "https://ctdbase.org/about/legal.jsp",
+      "quote": "Any reproduction or use for commercial purpose is prohibited without the prior express written permission of the MDI Biological Laboratory and NC State University.",
+      "confidence": "high"
+    },
+    {
+      "source": "https://ctdbase.org/about/legal.jsp",
+      "quote": "All forms of publication (e.g., web sites, research papers, databases, software applications, etc.) that use or rely on CTD data must cite CTD.",
+      "confidence": "high"
+    },
+    {
+      "source": "stages/01_download.py",
+      "quote": "url = \"http://ctdbase.org/reports/CTD_chem_gene_ixns.csv.gz\"",
+      "confidence": "high"
+    }
+  ],
+  "biobricks:reviewed": false,
+  "biobricks:reviewNotes": "Determined by BioBricks licensing-provenance annotation agent (Claude). All data originates from the Comparative Toxicogenomics Database (CTD, ctdbase.org), confirmed by the download stage URL (ctdbase.org/reports or /downloads) and the brick's own dcterms:license pointing to ctdbase.org/about/legal.jsp. The authoritative CTD legal page states commercial reproduction/use is PROHIBITED without prior express written permission of MDI Biological Laboratory and NC State University, and requires citation and CTD notification for any redistribution. Therefore class=restricted, merckCommercialUse=prohibited. NLM-derived fields (MeSH/PubMed) carry additional NLM attribution obligations. HUMAN REVIEWER: a commercial licensee (Merck) would need a separate written license from MDI Biological Laboratory / NC State (contact Catalyst Research) before any commercial use or redistribution.",
+  "prov:wasDerivedFrom": [
+    {
+      "@type": "dcat:Dataset",
+      "@id": "http://ctdbase.org/reports/CTD_chem_gene_ixns.csv.gz",
+      "dcterms:title": "CTD Chemical\u2013gene interactions report (CTD_chem_gene_ixns.csv.gz)",
+      "dcterms:license": {
+        "@id": "https://ctdbase.org/about/legal.jsp",
+        "dcterms:title": "CTD Data Usage / Legal Notice"
+      },
+      "dcterms:publisher": "MDI Biological Laboratory and NC State University"
+    }
+  ]
 }
